@@ -3,7 +3,7 @@
 A step-by-step technical log tracking the complete deployment, infrastructure design, and PowerShell provisioning sequence inside a virtualized home lab environment.
 
 ## Environment Topology & Grounding
-* **Hypervisor:** [Your VM Software, e.g., VMware Workstation / VirtualBox]
+* **Hypervisor:** VMware Workstation
 * **Operating System:** Windows Server 2022 Datacenter Evaluation Edition
 * **Target Domain:** `corp.local`
 * **Administrative Context:** Executed via Elevated Administrator PowerShell Session
@@ -79,3 +79,4 @@ Name
 Domain Users
 HR-Staff
 ```
+![PowerShell Active Directory Verification Output](01-ad-verification-logs.png)
